@@ -1,0 +1,263 @@
+/* Reset Dasar */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Palet Warna Mewah */
+:root {
+    --primary-color: #004d40; /* Hijau Tua/Teal Klasik */
+    --secondary-color: #ffc107; /* Emas/Kuning untuk Aksen */
+    --text-light: #f4f4f4;
+    --text-dark: #333;
+    --bg-light: #ffffff;
+    --bg-dark: #e8e8e8;
+}
+
+/* Font dan Tampilan Global */
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--bg-light);
+    transition: background-color 0.5s;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header Utama */
+.main-header {
+    background: var(--primary-color);
+    color: var(--text-light);
+    padding: 60px 20px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.main-header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.8em;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+}
+
+.main-header h2 {
+    font-weight: 300;
+    font-size: 1.2em;
+    opacity: 0.8;
+}
+
+/* Bagian Pengantar */
+.intro-section {
+    text-align: center;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+    border-bottom: 1px solid var(--bg-dark);
+}
+
+.intro-section h3 {
+    color: var(--primary-color);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 15px;
+    font-size: 1.8em;
+}
+
+/* Bagian Produk */
+.products-section h2 {
+    text-align: center;
+    color: var(--primary-color);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 40px;
+    font-size: 2.2em;
+}
+
+.product-card {
+    display: flex;
+    align-items: center;
+    background: var(--bg-light);
+    border: 1px solid var(--bg-dark);
+    border-radius: 10px;
+    margin-bottom: 30px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:nth-child(even) {
+    flex-direction: row-reverse; /* Tata letak bergantian */
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.product-card img {
+    width: 40%;
+    height: auto;
+    object-fit: cover;
+    display: block;
+    filter: brightness(0.95);
+}
+
+.product-info {
+    width: 60%;
+    padding: 30px;
+}
+
+.product-info h3 {
+    color: var(--secondary-color);
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.product-info .composition {
+    font-style: italic;
+    color: #666;
+    margin-bottom: 15px;
+}
+
+/* Bagian Interaksi (Like/Comment) */
+.interaction-section {
+    padding: 40px 0;
+    border-top: 1px solid var(--bg-dark);
+    text-align: center;
+}
+
+.interaction-section h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+    font-family: 'Playfair Display', serif;
+}
+
+.interaction-box {
+    margin-bottom: 20px;
+}
+
+.action-btn {
+    background-color: var(--primary-color);
+    color: var(--text-light);
+    border: none;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.1s;
+    font-size: 1em;
+}
+
+.action-btn:hover {
+    background-color: #00796b;
+}
+
+.action-btn:active {
+    transform: scale(0.98);
+}
+
+/* Formulir Komentar */
+.comment-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: var(--bg-dark);
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.comment-form input, .comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: 'Roboto', sans-serif;
+}
+
+.comment-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.comment-form .submit-btn {
+    background-color: var(--secondary-color);
+    color: var(--text-dark);
+    border: none;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.comment-form .submit-btn:hover {
+    background-color: #ffeb3b;
+}
+
+.hidden {
+    display: none;
+}
+
+/* Daftar Komentar */
+.comments-list {
+    max-width: 600px;
+    margin: 30px auto;
+    text-align: left;
+}
+
+.comment-entry {
+    border-bottom: 1px dotted #ccc;
+    padding: 10px 0;
+}
+
+.comment-entry:last-child {
+    border-bottom: none;
+}
+
+.comment-entry strong {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+.comment-entry span {
+    font-size: 0.9em;
+    color: #888;
+}
+
+/* Footer */
+.main-footer {
+    background: var(--text-dark);
+    color: var(--bg-dark);
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    margin-top: 40px;
+}
+
+/* Responsif Dasar */
+@media (max-width: 768px) {
+    .main-header h1 {
+        font-size: 2em;
+    }
+
+    .product-card {
+        flex-direction: column;
+    }
+
+    .product-card:nth-child(even) {
+        flex-direction: column;
+    }
+
+    .product-card img, .product-info {
+        width: 100%;
+    }
+
+    .product-card img {
+        height: 250px;
+    }
+}

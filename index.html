@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penicillin Beta-Lactam | PT Meprofarm Industries</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght=300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <audio id="background-music" loop autoplay>
+        <source src="dreams.mp3" type="audio/mpeg">
+    </audio>
+
+    <header class="main-header">
+        <h1>PT Meprofarm Pharmaceutical Industries</h1>
+        <h2>Inovasi dan Kualitas dalam Beta-Lactam Penicillin</h2>
+    </header>
+
+    <main class="container">
+        <section class="intro-section">
+            <h3>Selamat Datang di Portofolio Produk Penicillin</h3>
+            <p>PT Meprofarm Pharmaceutical Industries berkomitmen untuk menyediakan solusi kesehatan berkualitas tinggi. Jelajahi berbagai produk antibiotik Beta-Lactam Penicillin kami, yang diproduksi dengan standar farmasi tertinggi.</p>
+        </section>
+
+        <section class="products-section">
+            <h2>✨ Galeri Produk Unggulan ✨</h2>
+            
+            <article class="product-card">
+                <img src="Co-Amoxiclav.png" alt="Co-Amoxiclav Tablet Salut Selaput">
+                <div class="product-info">
+                    <h3>Co-Amoxiclav</h3>
+                    <p class="composition">Komposisi: Amoxicillin trihydrate setara Amoxicillin 500 mg dan Kalium Klavulanat setara Asam Klavulanat 125 mg.</p>
+                    <p class="description">**Deskripsi & Kegunaan:** Obat generik kombinasi Amoxicillin (antibiotik spektrum luas) dengan Asam Klavulanat (penghambat beta-laktamase). Digunakan untuk mengatasi infeksi bakteri yang resisten terhadap Amoxicillin saja, seperti infeksi saluran pernapasan, saluran kemih, kulit, dan jaringan lunak.</p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="Ancla.png" alt="ANCLA Amoxicillin trihydrate Potassium clavulanate">
+                <div class="product-info">
+                    <h3>ANCLA® (Amoxicillin trihydrate Potassium clavulanate)</h3>
+                    <p class="composition">Komposisi: Amoxicillin trihydrate setara Amoxicillin 500 mg dan Kalium Klavulanat setara Asam Klavulanat 125 mg.</p>
+                    <p class="description">**Deskripsi & Kegunaan:** Produk dagang yang memiliki kombinasi dan fungsi yang sama dengan Co-Amoxiclav. Efektif melawan infeksi bakteri yang memproduksi enzim beta-laktamase, memastikan spektrum aksi yang lebih luas.</p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="Amoxicillin.png" alt="Amoxicillin Trihydrate Kaplet 500 mg">
+                <div class="product-info">
+                    <h3>Amoxicillin Trihydrate Kaplet 500 mg</h3>
+                    <p class="composition">Komposisi: Tiap kaplet mengandung Amoxicillin setara 500 mg.</p>
+                    <p class="description">**Deskripsi & Kegunaan:** Antibiotik golongan Penicillin semi-sintetik. Digunakan untuk pengobatan infeksi yang disebabkan oleh bakteri sensitif terhadap Amoxicillin, seperti infeksi THT (telinga, hidung, tenggorokan), infeksi saluran cerna, dan infeksi kulit.</p>
+                </div>
+            </article>
+
+            <article class="product-card">
+                <img src="Clamixin.png" alt="CLAMIXIN Amoxicillin trihydrate Potassium clavulanate">
+                <div class="product-info">
+                    <h3>CLAMIXIN® (Amoxicillin trihydrate Potassium clavulanate)</h3>
+                    <p class="composition">Komposisi: Amoxicillin trihydrate setara Amoxicillin 500 mg dan Kalium Klavulanat setara Asam Klavulanat 125 mg (Diproduksi oleh PT Otto Pharmaceutical Industries).</p>
+                    <p class="description">**Deskripsi & Kegunaan:** Produk lain dengan kombinasi Amoxicillin dan Asam Klavulanat. Digunakan untuk infeksi yang memerlukan perlindungan dari degradasi Amoxicillin oleh enzim bakteri. Ini menunjukkan kemitraan produksi antara Meprofarm dan Otto.</p>
+                </div>
+            </article>
+        </section>
+
+        <section class="interaction-section">
+            <h2>Berikan Apresiasi Anda</h2>
+            <div class="interaction-box">
+                <button id="like-button" class="action-btn"><i class="fas fa-thumbs-up"></i> Like (<span id="like-count">0</span>)</button>
+                <button class="action-btn" onclick="document.getElementById('comment-form').classList.toggle('hidden')"><i class="fas fa-comment"></i> Tambah Komentar</button>
+            </div>
+
+            <form id="comment-form" class="comment-form hidden">
+                <h4>Tinggalkan Komentar</h4>
+                <input type="text" id="comment-name" placeholder="Nama Anda" required>
+                <textarea id="comment-text" placeholder="Tuliskan komentar Anda di sini..." required></textarea>
+                <button type="submit" class="submit-btn">Kirim Komentar</button>
+            </form>
+
+            <div id="comments-list" class="comments-list">
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Hak Cipta &copy; 2025 Gilang Muhamad Husen. Semua Hak Dilindungi.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
